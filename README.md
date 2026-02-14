@@ -2,7 +2,7 @@
 
 ###
 
-<p align="left">Olá, sou Michelly Lima!</p>
+<p align="left">👋Olá, sou Michelly Lima!</p>
 
 ###
 
@@ -11,17 +11,6 @@
 ###
 
 <p align="left">📚 Formação em andamento e Concluídas:<br><br>Engenharia de Software | Técnico em programação de jogos digitais | SAP ABAP Consultant<br><br>🎯 Focada no desenvolvimento Back-End<br><br>✨ Construindo projetos para desenvolver minhas habilidades com soluções eficientes e seguras.</p>
-
-###
-
-<h4 align="center">Minhas Estatísticas</h4>
-
-###
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=michellyL&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false&order=1" height="150" alt="stats graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=michellyL&locale=pt-br&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false&order=2" height="150" alt="languages graph"  />
-</div>
 
 ###
 
